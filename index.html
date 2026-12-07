@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Зміни в ТОВ «Вигідна покупка» («Аврора») 2022–2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#f4b400;--c2:#e0640f;--c3:#d99a00;--c4:#f08c3a;--mut:#6b5a33;--ink:#3a2e10}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#fffaeb;color:var(--ink);font-family:Manrope,system-ui,sans-serif}
+.blob{position:fixed;border-radius:50%;filter:blur(100px);animation:drift 16s ease-in-out infinite alternate}
+.blob:nth-child(1){width:50vw;height:30vw;background:#ffd84d;left:-10vw;top:-10vw;opacity:.55;rotate:-12deg}
+.blob:nth-child(2){width:44vw;height:36vw;background:#ffb347;right:-12vw;bottom:-14vw;opacity:.4;animation-delay:-6s}
+.blob:nth-child(3){width:34vw;height:16vw;background:#ffe98a;right:14vw;top:-4vw;opacity:.7;animation-delay:-11s}
+@keyframes drift{to{transform:translate(9vw,7vh) scale(1.3)}}
+.s{position:absolute;inset:0;padding:calc(6vh + env(safe-area-inset-top,0px)) 6vw 9vh;display:flex;flex-direction:column;justify-content:center;gap:2.2vh;opacity:0;visibility:hidden;transform:scale(1.05);transition:.8s cubic-bezier(.2,.8,.2,1)}
+.s.on{opacity:1;visibility:visible;transform:none}
+.s.out{transform:scale(.95)}
+[data-a]{opacity:0;transform:var(--t,translateY(34px))}
+[data-a=l]{--t:translateX(-80px)}[data-a=r]{--t:translateX(80px)}[data-a=z]{--t:scale(.6)}[data-a=d]{--t:translateY(-40px)}
+.on [data-a]{animation:in .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*.1s + .3s)}
+@keyframes in{to{opacity:1;transform:none}}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:700;line-height:1.15;background:linear-gradient(90deg,#b7791f,#e0640f 70%,#c2410c);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(1.8rem,3.8vw,3.6rem)}h2{font-size:clamp(1.5rem,3.1vw,2.8rem)}
+p,small,li{font-size:clamp(.9rem,1.3vw,1.3rem);line-height:1.45;color:var(--mut)}
+b{color:#2b2208;font-size:clamp(.95rem,1.4vw,1.4rem)}
+.k{color:#b45309;font-weight:600}
+.card{position:relative;background:rgba(255,255,255,.72);border:1px solid rgba(217,154,0,.35);backdrop-filter:blur(10px);border-radius:18px;padding:1.6vh 1.2vw;transition:.3s;display:flex;flex-direction:column;gap:.5vh;box-shadow:0 6px 18px #d9a10014}
+.card:hover{translate:0 -6px;border-color:var(--c1);box-shadow:0 14px 36px #f4b40040}
+.ic{font-size:clamp(1.4rem,2.4vw,2.3rem)}
+.grid{display:grid;gap:1.6vh 1.2vw}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g7{grid-template-columns:repeat(7,1fr)}
+.row{display:grid;gap:2.4vw;align-items:center}.two{grid-template-columns:1.15fr 1fr}.rev{grid-template-columns:1fr 1.1fr}
+.art{width:100%;max-height:62vh}
+.big{font:700 clamp(2rem,6vw,5.5rem) Unbounded,sans-serif;color:var(--c2);line-height:1}
+.num{font:700 clamp(1.3rem,2.6vw,2.4rem) Unbounded,sans-serif;color:var(--c2)}
+.yr{font:700 clamp(1rem,1.7vw,1.6rem) Unbounded,sans-serif;color:var(--c2)}
+.tl{position:relative;padding-top:4vh}.tl::before{content:"";position:absolute;top:1.2vh;left:0;right:0;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--c1),var(--c4),var(--c2));transform-origin:left;transform:scaleX(0)}
+.on .tl::before{animation:sx 2.4s .4s forwards}@keyframes sx{to{transform:none}}
+.tl .card::before{content:"";position:absolute;top:-3.6vh;left:1vw;width:1.6vh;height:1.6vh;border-radius:50%;background:var(--c2);box-shadow:0 0 0 6px #e0640f33}
+.bars{display:flex;align-items:flex-end;gap:1.2vw;height:40vh;padding-top:3vh;margin-bottom:4vh}
+.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.bar i{display:block;position:relative;width:100%;height:calc(var(--h)*1%);border-radius:12px 12px 3px 3px;background:linear-gradient(#ffd54a,#f5a524)}
+.bar.p i{background:linear-gradient(#ffa94d,#e0640f)}
+.bar b{position:absolute;top:-1.7em;left:50%;translate:-50% 0;white-space:nowrap;font-size:clamp(.75rem,1.1vw,1rem)}
+.bar small{position:absolute;bottom:-1.9em;left:50%;translate:-50% 0;white-space:nowrap}
+.on .bar i{animation:grow 1.3s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.6s + var(--i)*.15s)}
+@keyframes grow{from{height:0}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1}.on .draw{animation:dr 2.4s ease .8s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.fl,.pulse,.spin,.scan{transform-box:fill-box;transform-origin:center}
+.fl{animation:fl 3.5s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-14px)}}
+.pulse{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.14)}}
+.spin{animation:spin 22s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.scan{animation:scan 1.6s ease-in-out infinite alternate}@keyframes scan{to{transform:translateY(40px)}}
+.flow{stroke-dasharray:6 8;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-14}}
+.st:not(:last-child)::after{content:"➜";position:absolute;right:-1.15vw;top:50%;color:var(--c2);font-size:1.4vw;z-index:2}
+.prog{height:.9vh;background:#e0a8001f;border-radius:9px;overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--c1),var(--c4),var(--c2));transform-origin:left;transform:scaleX(0)}
+.on .prog i{animation:sx 3s .6s forwards}
+.li{display:grid;grid-template-columns:auto 1fr;gap:1vw;align-items:center}
+.rw{display:grid;grid-template-columns:1fr .8fr 1.9fr;gap:1.2vw;align-items:center}
+.m{padding:1vh 1vw;border-radius:14px;background:linear-gradient(90deg,#ffe58a99,#ffc98066);border:1px solid #d99a0044;font-weight:700;font-size:clamp(.8rem,1.1vw,1.05rem);color:#2b2208}
+.m::before{content:"➜ ";color:var(--c2)}
+.chip{display:inline-block;margin:.3em .3em 0 0;padding:.3em .8em;border-radius:99px;background:#fff;border:1px solid #d99a0055;font-size:clamp(.85rem,1.15vw,1.1rem);color:var(--ink)}
+ol{columns:2;column-gap:3vw;padding-left:1.4em}ol li{break-inside:avoid;margin-bottom:1vh;font-size:clamp(.75rem,1.05vw,1.05rem)}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--c1),var(--c4),var(--c2));transition:width .6s;z-index:9}
+.ctl{position:fixed;left:2vw;bottom:calc(2vh + env(safe-area-inset-bottom,0px));display:flex;gap:.6vw;opacity:.5;transition:.3s;z-index:9}.ctl:hover{opacity:1}
+.ctl button{width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid #d99a0077;background:#fff;color:var(--ink);font-size:1.2rem;cursor:pointer}
+#cnt{position:fixed;right:2vw;bottom:calc(2.4vh + env(safe-area-inset-bottom,0px));font:600 .9rem Manrope;color:var(--mut);z-index:9}
+@media(max-width:800px){.g3,.g4,.two,.rev{grid-template-columns:1fr 1fr}.g7{grid-template-columns:repeat(2,1fr)}.rw{grid-template-columns:1fr}.art{max-height:30vh}.s{overflow:auto}}
+h1,h2{background-size:220% 100%}@keyframes sh{to{background-position:100% 0}}
+.on h1[data-a],.on h2[data-a]{animation:in .9s cubic-bezier(.2,.8,.2,1) both,sh 7s ease-in-out infinite alternate;animation-delay:calc(var(--i)*.1s + .3s),1.2s}
+.ic{display:inline-block;animation:bob 3s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-6px) rotate(6deg)}}
+.card:nth-child(even) .ic{animation-delay:-1.4s}
+[data-a=f]{--t:rotate(-10deg) scale(.6)}[data-a=b]{--t:translateY(70px) scale(.85)}
+.deco{position:absolute;right:5vw;top:calc(4vh + env(safe-area-inset-top,0px));width:13vw;max-height:26vh}
+.s>h2{max-width:76%}
+.concl{position:relative;background:linear-gradient(135deg,#ffe58a,#ffc266);border-left:8px solid var(--c2);border-radius:18px;padding:1.8vh 1.6vw;color:#2b2208;font-size:clamp(1rem,1.5vw,1.45rem);line-height:1.5;font-weight:600;box-shadow:0 10px 30px #e0640f33}
+.concl::after{content:"";position:absolute;inset:-4px;border-radius:22px;border:2px solid #e0640f;opacity:0;animation:ring 2.4s ease-out 1.5s infinite;pointer-events:none}@keyframes ring{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.04)}}
+.concl .tag{display:inline-block;background:#e0640f;color:#fff;border-radius:99px;padding:.2em .9em;margin-bottom:.8vh;font:800 clamp(.8rem,1.1vw,1rem) Manrope}
+.concl b{font-size:inherit;color:#2b2208}.risk{background:linear-gradient(135deg,#fff3c4,#ffe0a3);border-left-color:#b45309}
+.dot{position:fixed;bottom:-5vh;border-radius:50%;background:#ffd54a;opacity:.45;animation:rise linear infinite;pointer-events:none}@keyframes rise{to{transform:translate(4vw,-115vh)}}
+@media(max-width:800px){.deco{display:none}.s>h2{max-width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd54a"/><stop offset="1" stop-color="#f08c3a"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc933"/><stop offset="1" stop-color="#e0640f"/></linearGradient></defs></svg>
+<div class="blob"></div><div class="blob"></div><div class="blob"></div>
+<div id="bar"></div>
+
+<!-- 1 -->
+<section class="s"><div class="row two">
+<div style="display:flex;flex-direction:column;gap:2.4vh">
+<span class="k" data-a="d">Індивідуальне навчально-дослідне завдання · Управління змінами</span>
+<h1 data-a="l">Процес проведення змін у ТОВ «Вигідна покупка»</h1>
+<p data-a="l" style="font-size:clamp(1rem,1.6vw,1.5rem);color:var(--ink)">Мережа мультимаркетів «Аврора», 2022–2026 рр.</p>
+<p data-a>Підготувала: <b>Первак Марія</b>, студентка групи ЕКММ-11с<br>Перевірила: доц. Грищук А. М.<br>ЛНУ імені Івана Франка, економічний факультет · Львів – 2026</p></div>
+<svg class="art" viewBox="0 0 400 340" data-a="r">
+<circle cx="200" cy="160" r="135" fill="url(#g1)" opacity=".3" class="pulse"/>
+<rect x="70" y="120" width="260" height="190" rx="14" fill="#fff6d6" stroke="#d99a00" stroke-opacity=".6"/>
+<path d="M58 120h284l-22-52H80z" fill="url(#g1)"/><path d="M118 68l-6 52M168 68l-3 52M220 68v52M272 68l3 52M322 68l6 52" stroke="#fff" stroke-opacity=".35" stroke-width="12"/>
+<rect x="128" y="134" width="144" height="36" rx="8" fill="#3a2e10"/><text x="200" y="160" text-anchor="middle" fill="#ffd54a" font-family="Unbounded,sans-serif" font-size="19">АВРОРА</text>
+<rect x="88" y="186" width="90" height="72" rx="8" fill="url(#g2)" opacity=".5"/><rect x="226" y="186" width="74" height="124" rx="8" fill="#fff" stroke="#e0640f"/>
+<circle cx="288" cy="250" r="4" fill="#e0640f"/>
+<g class="fl"><rect x="20" y="40" width="92" height="30" rx="15" fill="#f4b400"/><text x="66" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#3a2e10">від 4 грн</text></g>
+<g class="fl" style="animation-delay:-1.5s"><circle cx="350" cy="90" r="20" fill="#e0640f"/><text x="350" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">₴</text></g>
+<g class="fl" style="animation-delay:-2.5s"><circle cx="48" cy="200" r="14" fill="#ffd54a"/><circle cx="360" cy="200" r="10" fill="#f08c3a"/></g>
+<ellipse cx="200" cy="322" rx="170" ry="9" fill="#d99a00" opacity=".25"/></svg></div></section>
+
+<!-- 2 -->
+<section class="s"><span class="k" data-a="d">1. Юридичні атрибути</span><h2 data-a="l">Хто така «Аврора» юридично</h2>
+<svg class="deco fl" viewBox="0 0 120 120"><rect x="25" y="30" width="70" height="80" rx="6" fill="#fff6d6" stroke="#d99a00" stroke-width="2"/><path d="M20 30h80l-10-18H30z" fill="url(#g1)"/><g fill="#f4b400"><rect x="36" y="44" width="12" height="12" rx="2"/><rect x="54" y="44" width="12" height="12" rx="2"/><rect x="72" y="44" width="12" height="12" rx="2"/><rect x="36" y="64" width="12" height="12" rx="2"/><rect x="72" y="64" width="12" height="12" rx="2"/></g><rect x="52" y="82" width="16" height="28" rx="3" fill="#e0640f"/><circle class="pulse" cx="96" cy="26" r="14" fill="#e0640f"/><path d="M89 26l5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<div class="grid g3" id="attrs"></div></section>
+
+<!-- 3 -->
+<section class="s"><span class="k" data-a="d">2. Діяльність 2011–2026</span><h2 data-a="l">Від одного магазину в Полтаві до 1 900+ точок</h2>
+<svg class="deco" viewBox="0 0 120 120"><circle class="pulse" cx="18" cy="20" r="10" fill="#ffd54a"/><g fill="#fff6d6" stroke="#d99a00" stroke-width="2"><rect x="8" y="80" width="26" height="30" rx="3"/><rect x="42" y="60" width="30" height="50" rx="3"/><rect x="80" y="34" width="34" height="76" rx="3"/></g><g fill="url(#g1)"><path d="M5 80h32l-4-10H9z"/><path d="M39 60h36l-4-10H43z"/><path d="M77 34h40l-5-12H82z"/></g><path class="draw" pathLength="1" d="M30 56Q62 46 84 14" stroke="#e0640f" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M76 14h12l2 12" stroke="#e0640f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<div class="grid g7 tl" id="tl"></div>
+<p class="concl" data-a="z"><b>Висновок:</b> десятиліття поділяється на довоєнне масштабування (2016–2021) і трансформацію під час війни (2022–2026).</p></section>
+
+<!-- 4 -->
+<section class="s"><span class="k" data-a="d">3. Фінансові результати</span><h2 data-a="l">Виторг зріс майже вдесятеро</h2>
+<div class="row two"><div class="card" data-a="z"><small>Чистий дохід, млрд грн</small><div class="bars" id="bars"></div>
+<small>2024 — без ПДВ (46,2 з ПДВ); 2025 — з ПДВ; 2026 — 9 місяців</small></div>
+<div style="display:flex;flex-direction:column;gap:2vh">
+<div class="card" data-a="r"><small>Чистий прибуток, млрд грн</small>
+<svg viewBox="0 0 300 150"><polyline class="draw" pathLength="1" points="20,110 80,65 140,18 200,22 260,38" fill="none" stroke="url(#g2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e0640f"><circle cx="20" cy="110" r="5"/><circle cx="80" cy="65" r="5"/><circle cx="140" cy="18" r="5"/><circle cx="200" cy="22" r="5"/><circle cx="260" cy="38" r="5"/></g>
+<g fill="#3a2e10" font-size="12" text-anchor="middle"><text x="20" y="96">0,43</text><text x="80" y="52">2,29</text><text x="140" y="8">4,24</text><text x="200" y="44">4,09</text><text x="260" y="62">3,42</text></g>
+<g fill="#6b5a33" font-size="11" text-anchor="middle"><text x="20" y="140">2021</text><text x="80" y="140">2022</text><text x="140" y="140">2023</text><text x="200" y="140">2024</text><text x="260" y="140">9м 2026</text></g></svg></div>
+<div class="card" data-a="r"><span class="big" data-n="32" data-p="+" data-s="%"></span><p>зростання виторгу за 9 міс. 2026 — найвищий темп серед топ-10 ритейлерів (Опендатабот); за чистим прибутком — 2-ге місце в галузі</p></div></div></div></section>
+
+<!-- 5 -->
+<section class="s"><span class="k" data-a="d">4. Види змін 2022–2026</span><h2 data-a="l">Шість напрямів трансформації</h2>
+<svg class="deco" viewBox="0 0 120 120"><g class="spin" stroke="#e0640f" stroke-width="6" stroke-linecap="round"><path d="M60 8v14M60 98v14M8 60h14M98 60h14M23 23l10 10M87 87l10 10M97 23L87 33M33 87L23 97"/></g><circle cx="60" cy="60" r="30" fill="url(#g1)"/><circle cx="60" cy="60" r="12" fill="#fff6d6"/><circle class="pulse" cx="60" cy="60" r="5" fill="#e0640f"/></svg>
+<div class="grid g3" id="types"></div></section>
+
+<!-- 6 -->
+<section class="s"><span class="k" data-a="d">5. Основні причини змін</span><h2 data-a="l">Війна, ринок і власні амбіції</h2>
+<div class="row rev"><div class="card" data-a="z" style="align-items:center;text-align:center;gap:1.5vh">
+<svg viewBox="0 0 100 100" style="width:34%"><g fill="none" stroke="#e8590c" stroke-width="2"><circle class="pulse" cx="50" cy="50" r="12"/><circle class="pulse" style="animation-delay:-1s" cx="50" cy="50" r="28"/><circle class="pulse" style="animation-delay:-2s" cx="50" cy="50" r="44"/></g><circle cx="50" cy="50" r="5" fill="#e8590c"/></svg>
+<span class="big" data-n="200" data-p="" data-s="+"></span><b>магазинів втрачено у 2022 р.</b>
+<p>Обстріли, відключення світла, знищення двох розподільних центрів на Київщині (серпень 2026).</p></div>
+<div style="display:flex;flex-direction:column;gap:1.3vh" id="why"></div></div></section>
+
+<!-- 7 -->
+<section class="s"><span class="k" data-a="d">6. Етапи проведення змін</span><h2 data-a="l">Модель Курта Левіна на прикладі «Аврори»</h2>
+<div class="grid g4" id="lewin"></div><div class="prog"><i></i></div></section>
+
+<!-- 8 -->
+<section class="s"><span class="k" data-a="d">7. Технологічні та енергетичні зміни</span><h2 data-a="l">Цифровізація як умова масштабу</h2>
+<div class="row two"><svg class="art" viewBox="0 0 400 300" data-a="l">
+<circle cx="90" cy="70" r="32" fill="url(#g1)" class="pulse"/><g class="spin" stroke="#e0640f" stroke-width="4" stroke-linecap="round"><path d="M90 14v14M90 112v14M34 70h14M132 70h14M50 30l10 10M120 100l10 10M130 30l-10 10M60 100l-10 10"/></g>
+<g fill="url(#g2)" stroke="#b45309" stroke-opacity=".5"><path d="M20 240l30-60h90l-30 60z"/><path d="M125 240l30-60h90l-30 60z"/></g>
+<path d="M80 180l-30 60M110 180l-30 60M185 180l-30 60M215 180l-30 60M35 210h98M140 210h98" stroke="#fff" stroke-opacity=".7"/>
+<g transform="translate(272 60)"><rect width="104" height="180" rx="12" fill="#fff6d6" stroke="#d99a00"/><rect x="10" y="12" width="84" height="62" rx="6" fill="url(#g2)"/>
+<path class="draw" pathLength="1" d="M30 44l14 14 30-28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<rect x="10" y="92" width="84" height="48" rx="6" fill="#3a2e10"/><path d="M20 100v32M28 100v32M34 100v32M44 100v32M52 100v32M62 100v32M70 100v32M80 100v32" stroke="#fff" stroke-width="3"/><rect class="scan" x="10" y="96" width="84" height="3" fill="#ff6b3d"/>
+<rect x="30" y="152" width="44" height="10" rx="5" fill="#f4b400"/></g>
+<rect x="0" y="248" width="400" height="3" fill="#d99a00" opacity=".4"/></svg>
+<div style="display:flex;flex-direction:column;gap:1.6vh">
+<div data-a="r"><span class="chip">WMS</span><span class="chip">TMS</span><span class="chip">«біржа маршрутів»</span><span class="chip">ЕДО</span><span class="chip">LMS</span><span class="chip">avrora.ua</span><span class="chip">мобільний застосунок</span><span class="chip">чат-боти</span><span class="chip">прайс-чекери</span></div>
+<div class="card" data-a="r"><span class="num">до <span data-n="5" data-s=" млн грн"></span></span><p>щорічної економії дає електронний документообіг із постачальниками</p></div>
+<div class="card" data-a="r"><span class="num"><span data-n="26" data-s=" → "></span><span data-n="12" data-s=" млн грн"></span></span><p>інвестиції в сонячні станції на РЦ у Вінниці та Полтаві й економія за два роки</p></div>
+<div class="card" data-a="r"><b>🏆 X-Ray 2025</b><p>каси самообслуговування («швидкокаси») визнано інновацією року</p></div></div></div></section>
+
+<!-- 9 -->
+<section class="s"><span class="k" data-a="d">8. Стратегічні та інвестиційні зміни</span><h2 data-a="l">Румунія, Болгарія та відбудова WestGate</h2>
+<div class="row rev"><svg class="art" viewBox="0 0 420 330" data-a="l">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0640f"/></marker></defs>
+<g fill="none" stroke="#e0640f" stroke-width="3" marker-end="url(#ah)"><path class="flow" d="M122 165C180 165 190 50 244 50"/><path class="flow" d="M122 165H244"/><path class="flow" d="M122 165C180 165 190 280 244 280"/></g>
+<circle class="pulse" cx="65" cy="165" r="62" fill="url(#g1)" opacity=".35"/>
+<rect x="10" y="125" width="112" height="80" rx="18" fill="url(#g1)"/>
+<text x="66" y="160" text-anchor="middle" font-size="16" font-weight="800" fill="#3a2e10">Україна</text><text x="66" y="181" text-anchor="middle" font-size="12" fill="#3a2e10">штаб · Полтава</text>
+<g fill="#fff" stroke="#f0b429" stroke-width="2"><rect x="246" y="10" width="164" height="80" rx="16"/><rect x="246" y="125" width="164" height="80" rx="16"/><rect x="246" y="240" width="164" height="80" rx="16"/></g>
+<g text-anchor="middle" fill="#3a2e10"><g font-size="15" font-weight="800"><text x="328" y="44">🏗️ Київщина</text><text x="328" y="159">🇷🇴 Румунія</text><text x="328" y="274">🇧🇬 Болгарія</text></g>
+<g font-size="12" fill="#6b5a33"><text x="328" y="66">WestGate: відбудова</text><text x="328" y="182">Сучава 2023 → Бакеу 2024</text><text x="328" y="297">юрособа й команда</text></g></g>
+<g font-size="11" font-weight="700" fill="#b45309" text-anchor="middle"><text x="188" y="104">внутрішній ринок</text><text x="185" y="156">ЄС: 1-й ринок</text><text x="188" y="238">ЄС: 2-й ринок</text></g></svg>
+<div class="grid" style="grid-template-columns:1fr 1fr" id="geo"></div></div></section>
+
+<!-- 10 -->
+<section class="s"><span class="k" data-a="d">9. Опір змінам</span><h2 data-a="l">Як долали опір: підхід Коттера і Шлезінгера</h2>
+<svg class="deco fl" viewBox="0 0 120 120"><circle cx="38" cy="52" r="14" fill="#f4b400"/><path d="M14 108q0-34 24-34t24 34z" fill="url(#g1)"/><circle cx="82" cy="52" r="14" fill="#f08c3a"/><path d="M58 108q0-34 24-34t24 34z" fill="url(#g2)"/><path class="pulse" d="M60 22c-5-10-19-3-12 7l12 12 12-12c7-10-7-17-12-7z" fill="#e0640f"/></svg>
+<div style="display:flex;flex-direction:column;gap:1.4vh" id="res"></div>
+<p class="concl" data-a="z"><b>Висновок:</b> переважали м’які, людиноцентричні методи — навчання, підтримка, залучення — разом із рішучими кадровими перезавантаженнями на міжнародному напрямі.</p></section>
+
+<!-- 11 -->
+<section class="s"><span class="k" data-a="d">10. Ефективність змін</span><h2 data-a="l">Економічний і соціальний результат</h2>
+<svg class="deco fl" viewBox="0 0 120 120"><path d="M38 20h44v28q0 22-22 22t-22-22z" fill="url(#g1)" stroke="#b45309" stroke-width="2"/><path d="M38 28H22q0 22 18 24M82 28h16q0 22-18 24" fill="none" stroke="#e0640f" stroke-width="4"/><rect x="54" y="70" width="12" height="16" fill="#d99a00"/><rect x="40" y="86" width="40" height="12" rx="4" fill="#e0640f"/><path class="pulse" d="M60 30l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z" fill="#fff6d6"/></svg>
+<div class="grid g3" id="stats"></div>
+<div class="grid" style="grid-template-columns:1.4fr 1fr;gap:1.2vw"><div class="concl" data-a="z"><span class="tag">✅ Висновок</span><br>Зміни були високоефективними: компанія зберегла темпи зростання у воєнний час і посилила репутацію відповідального роботодавця.</div><div class="concl risk" data-a="r"><span class="tag">⚠️ Ризики</span><br>Висока капіталомісткість проєктів, залежність від безпекової ситуації та мала частка іноземних ринків у виторгу.</div></div></section>
+
+<!-- 12 -->
+<section class="s"><span class="k" data-a="d">Матеріали</span><h2 data-a="l">Список використаних джерел</h2><ol id="src"></ol></section>
+
+<div class="ctl"><button onclick="go(i-1)">‹</button><button onclick="go(i+1)">›</button><button onclick="fs()" title="Повний екран (F)">⛶</button></div>
+<div id="cnt"></div>
+
+<script>
+const $=s=>document.querySelector(s),S=[...document.querySelectorAll('.s')];
+const R=(id,a,f)=>$(id).innerHTML=a.map(f).join('');
+R('#attrs',[['🏷️','ЄДРПОУ','41130363'],['📅','Державна реєстрація','06.02.2017'],['💰','Статутний капітал','14,5 млн грн'],['📍','Юридична адреса','смт Опішня, Полтавська обл.'],['🏢','Головний офіс','м. Полтава'],['🧾','КВЕД 47.19','Роздрібна торгівля в неспеціалізованих магазинах'],['🌐','Засновник (100%)','Авроритейл Інвестментс Лімітед, Кіпр'],['👥','Бенефіціар і співвласники','Л. Жиденко, Т. Панасенко, Л. Клименко, EEGF III (Horizon Capital)'],['🤝','Членство','ACC, EBA, Глобальний договір ООН, UNIC, RAU']],
+([e,k,v],j)=>`<div class="card" data-a="${j%2?'f':'b'}"><span class="ic">${e}</span><small>${k}</small><b>${v}</b></div>`);
+R('#tl',[['2011','🌱','Заснування в Полтаві'],['2015','🏪','100 магазинів'],['2021','💼','~650 магазинів; прихід інвестора'],['2022','🛡️','Початок повномасштабної війни — антикризовий режим'],['2023','🔔','1 000-й магазин'],['2024','🏁','1 500-й магазин'],['2026','🚀','1 900+ магазинів в Україні']],
+([y,e,t])=>`<div class="card" data-a><span class="yr">${y}</span><span class="ic">${e}</span><p>${t}</p></div>`);
+R('#bars',[['2021',5.82],['2022',13.98],['2023',27.01],['2024',37.98],['2025',58.6],['9м 2026',45.52]],
+([y,v],j)=>`<div class="bar${j==5?' p':''}" style="--i:${j}"><i style="--h:${v/58.6*100}"><b>${String(v).replace('.',',')}</b><small>${y}</small></i></div>`);
+R('#types',[['🛡️','Операційні, антикризові','реактивні, швидкі','Релокація з прифронтових зон, перебудова логістики'],['🌍','Стратегічні, інвестиційні','проактивні, трансформаційні','Вихід на ринки ЄС, великі інвестиційні проєкти'],['🛒','Форматні, продуктові','проактивні, еволюційні','«Мультимаркет», формат «МАКСІ» від 400 м², ~50% українських товарів'],['🤖','Технологічні, цифрові','проактивні, системні','Автоматизація складів, логістики й продажів, ШІ-інструменти'],['🧩','Структурні, управлінські','планові, адаптивні','Aurora Digital, LEAN-напрям, оновлена оргструктура'],['🤝','Кадрові, культурні','підтримувальні, планові','Avrora Students, нова корпоративна культура']],
+([e,t,n,x],j)=>`<div class="card" data-a="${['f','b','r'][j%3]}"><span class="ic">${e}</span><b>${t}</b><small class="k">${n}</small><p>${x}</p></div>`);
+R('#why',[['📈','Ринкові','Інфляція, падіння доходів, конкуренція з «АТБ», «Сільпо», «Форою», EVA'],['👷','Кадрові','Мобілізація й міграція — дефіцит працівників'],['🎯','Внутрішні','Інвестор: амбіція кратного масштабування та виходу на ринки ЄС'],['💡','Технологічні й регуляторні','Омніканальність, електронні сервіси, нові митні вимоги'],['🌱','Інституційні та ESG','WEPs (2024), очікування партнерів щодо соціальної відповідальності']],
+([e,t,x])=>`<div class="card li" data-a="r"><span class="ic">${e}</span><div><b>${t}</b><p>${x}</p></div></div>`);
+R('#lewin',[['❄️','Розморожування','лют.–груд. 2022','Усвідомлення, що довоєнна модель більше не працює; перехід на антикризове управління'],['💧','Підготовка та старт руху','2023','Пілотування нових рішень і першого зарубіжного ринку, програма «Траєкторія»'],['🌊','Активне здійснення змін','2024–2025','Масштабування: +595 магазинів, цифрові системи, міжнародна логістика'],['🧊','Закріплення змін','2026 і далі','Нові практики закріплюються в структурі й культурі, зростає стійкість до ударів']],
+([e,t,p,x],j)=>`<div class="card st" data-a="z"><span class="big" style="font-size:clamp(2rem,4vw,3.6rem)">${e}</span><b>${t}</b><small class="k">${p}</small><p>${x}</p></div>`);
+R('#geo',[['🇷🇴','Румунія в цифрах','65 магазинів (лют. 2026); виторг $26,32 млн за 2025 р. — ~2% групи; 11 точок закрито'],['🏗️','WestGate, $63 млн','перша черга 7 000+ м² (лютий 2025), 1,3 млрд грн інвестицій у 2025 р.'],['🌱','Aurora Next','фонд запущено в березні 2026 р.'],['🛂','Статус АЕО','спрощені митні процедури з кінця 2025 р.']],
+([e,t,x])=>`<div class="card" data-a="r"><span class="ic">${e}</span><b>${t}</b><p>${x}</p></div>`);
+R('#res',[['😰','Страх, стрес і невизначеність воєнного часу','Допомога і підтримка','Зарплата 18–21 тис. грн, 100% компенсація проїзду, знижка 15%, доплати ВПО (1 000 грн) та особам з інвалідністю (2 000 грн/міс.)'],['🔄','Опір цифровізації (WMS, LMS, каси) та Lean','Навчання і комунікація','Навчальний центр (60+ програм), LMS-академія, чат-боти, бізнес-симуляції, культура Kaizen'],['🌐','Складність управління в Румунії','Переговори, залучення, кадрові рішення','Перезавантаження румунської команди (2024), нові управлінські підходи під кураторством штаб-квартири'],['🎖️','Бар’єри інклюзії та реінтеграції ветеранів','Залучення, підтримка, навчання','Chief Veterans Officer, 4 курси безбар’єрності з ШІ-озвученням, дистанційні вакансії з обладнанням']],
+([e,a,m,x])=>`<div class="rw" data-a="l"><div class="card li"><span class="ic">${e}</span><b>${a}</b></div><div class="m">${m}</div><p>${x}</p></div>`);
+R('#stats',[['🏛️',8.6,1,'',' млрд','грн податків за 2025 р. — топ-20 платників України'],['⭐',59,0,'','','індекс лояльності NPS (370+ млн покупок у 2025 р.)'],['👥',17000,0,'','+','працівників; ТОП-50 роботодавців України 2026'],['🎗️',929,0,'',' млн','грн на благодійність і Сили оборони (2022–2026)'],['🎖️',108,0,'','','ветеранів у команді; 20 млн грн грантів «Траєкторії»'],['🇺🇦',600,0,'','+','українських виробників-партнерів']],
+([e,n,d,p,s,t],j)=>`<div class="card" data-a="${j<3?'d':'z'}"><span class="ic">${e}</span><span class="num" data-n="${n}" data-d="${d}" data-p="${p}" data-s="${s}"></span><p>${t}</p></div>`);
+R('#src',['Clarity Project. ТОВ «ВИГІДНА ПОКУПКА» (ЄДРПОУ 41130363). clarity-project.info/edr/41130363','LIGA360. ЄДРПОУ 41130363 — ТОВ «ВИГІДНА ПОКУПКА». 2026. ligazakon.net','Pravosvit. ТОВ «ВИГІДНА ПОКУПКА»: керівник, адреса, КВЕД. 2026. pravosvit.com.ua/company/41130363','Аврора (мережа). Вікіпедія. uk.wikipedia.org/wiki/Аврора_(мережа)','За рік виторг найбільших ритейлерів України зріс на 17%. Цензор.НЕТ (за даними Опендатабот), 07.12.2026','Виторг топ-10 ритейлерів України зріс на 17%. Комерсант Український, 07.12.2026','Виторг «Аврори» у 2025 році зріс майже на третину, до 58 млрд грн. Forbes Ukraine, 15.01.2026','«Аврора» отримала в Румунії $26,3 млн виторгу за 2025 рік. Forbes Ukraine, 25.02.2026','«Аврора» почала відбудову логістичного комплексу під Києвом. Forbes Ukraine, 18.06.2025','Вплив цифровізації і застосування ШІ на бізнес. Кейс «Аврори». Cases.media, 06.10.2025','Як в «Аврорі» формують культуру безбар’єрності. robota.avrora.ua, 16.03.2026','«Аврора» відкрила віддалені вакансії для ветеранів. ШОТАМ, 19.11.2025','Ветерани НаУКМА знайомилися з роботою «Аврори». robota.avrora.ua, 01.12.2025','Управління змінами: підручник / Грибик І. І. та ін. Львів: Растр-7, 2023. 246 с.','Kotter J. P., Schlesinger L. A. Choosing Strategies for Change. Harvard Business Review. 2008. Vol. 86, No. 7/8. P. 130–139','Новини компанії «Аврора». corporate.avrora.ua/news'],t=>`<li data-a>${t}</li>`);
+S.forEach(s=>s.querySelectorAll('[data-a]').forEach((e,k)=>e.style.setProperty('--i',k)));
+let i=0,auto=1;
+function cnt(r){r.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,d=+el.dataset.d||0,s=el.dataset.s||'',p=el.dataset.p||'',t0=performance.now()+600;(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/1600)),e=1-Math.pow(1-k,3);el.textContent=p+(n*e).toLocaleString('uk-UA',{minimumFractionDigits:d,maximumFractionDigits:d})+s;if(k<1)requestAnimationFrame(f)})(performance.now())})}
+function go(n){n=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>{s.classList.toggle('on',k===n);s.classList.toggle('out',k<n)});i=n;$('#bar').style.width=(n+1)/S.length*100+'%';$('#cnt').textContent=(n+1)+' / '+S.length;cnt(S[n]);history.replaceState(null,'','#'+(n+1))}
+function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}
+addEventListener('keydown',e=>{const k=e.key;if(auto&&!document.fullscreenElement&&!/^[fFаА]$/.test(k)&&k!='Escape'){auto=0;fs()}
+if(['ArrowRight','ArrowDown','PageDown',' '].includes(k)){e.preventDefault();go(i+1)}else if(['ArrowLeft','ArrowUp','PageUp'].includes(k)){e.preventDefault();go(i-1)}else if(k=='Home')go(0);else if(k=='End')go(S.length-1);else if(/^[fFаА]$/.test(k))fs()});
+let x0;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)go(i+(d<0?1:-1))});
+for(let k=0;k<16;k++){const d=document.createElement('div'),z=8+Math.random()*22;d.className='dot';d.style.cssText=`left:${Math.random()*100}vw;width:${z}px;height:${z}px;animation-duration:${14+Math.random()*16}s;animation-delay:-${Math.random()*20}s`;document.body.prepend(d)}
+document.addEventListener('click',e=>e.target.blur&&e.target.blur());
+go((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>
